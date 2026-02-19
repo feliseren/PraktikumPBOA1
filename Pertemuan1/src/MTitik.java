@@ -18,7 +18,6 @@ public class MTitik {
         T1.setOrdinat(10);
         T2.printTitik();
 
-        Titik T3 = new Titik();
         Titik T4 = new Titik(3,5);
 
         System.out.println("Jumlah Objek Titik = " + Titik.getCounterTitik());
